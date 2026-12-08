@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{margin:0}[hidden]{display:none!important}</style>
+<title>بوتيك روز</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=Tajawal:wght@400;500;700&display=swap">
+<style>
+/* single neon-night look: sign-style hero, category tabs, product grid, cart drawer */
+:root{color-scheme:dark;--bg:#0d0618;--panel:#180c2b;--line:#3a2160;--fg:#f8f0ff;--mut:#bca9d6;--pink:#ff2bd6;--cyan:#22e8ff;--mint:#39ffb0;--disp:'Lalezar','Tajawal',sans-serif;--body:'Tajawal',Tahoma,sans-serif}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:16px/1.7 var(--body);direction:rtl}
+.wrap{max-width:1040px;margin:auto;padding-inline:16px}
+button,input,textarea{font:inherit;color:inherit}
+button,.btn{cursor:pointer;border-radius:999px;border:2px solid var(--cyan);background:transparent;padding:8px 18px;font-weight:700;text-decoration:none;color:var(--fg);display:inline-block;text-align:center}
+button:hover,.btn:hover{box-shadow:0 0 14px var(--cyan)}
+:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+header{text-align:center;padding-block:36px 24px;background:radial-gradient(ellipse at 50% 30%,#3b0f52 0,transparent 65%)}
+.logo{width:170px;max-width:60%;filter:drop-shadow(0 0 5px #ff2bd6) drop-shadow(0 0 18px #ff2bd699)}
+h1{font:400 clamp(44px,12vw,84px)/1.3 var(--disp);margin:0;text-shadow:0 0 8px var(--pink),0 0 28px var(--pink)}
+.tag{margin:0;color:var(--cyan);font-size:19px;text-shadow:0 0 10px #22e8ff88}
+.where{color:var(--mut);margin:8px 0 18px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-block:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;gap:8px;flex-wrap:wrap;padding-block:10px;align-items:center}
+nav button{padding:4px 14px;border-color:var(--line)}
+nav button[aria-pressed=true]{border-color:var(--pink);box-shadow:0 0 12px var(--pink)}
+#open{margin-inline-start:auto;border-color:var(--mint)}
+.note{color:var(--mut);font-size:14px;margin:18px 0 12px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.card{--c:var(--pink);background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:8px;text-align:center}
+.card:hover{border-color:var(--c);box-shadow:0 0 18px -4px var(--c)}
+.card svg{width:84px;height:84px;margin:6px auto;fill:none;stroke:var(--c);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 6px var(--c))}
+.card img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px}
+.card strong{color:var(--mint)}
+#q{margin-top:18px}
+.card h3{margin:0;font-size:17px;line-height:1.4}
+.card p{margin:0;color:var(--mut);font-size:14px}
+.card button{margin-top:auto;border-color:var(--c);padding:6px}
+.info{margin-block:40px 0;padding-block:24px 90px;border-top:1px solid var(--line);text-align:center}
+.info h2,aside h2{font:400 30px var(--disp);margin:0 0 6px}
+.num{direction:ltr;display:inline-block;user-select:all;font-size:22px;font-weight:700;color:var(--mint)}
+aside{position:fixed;inset:0;z-index:20;background:#05020bcc;display:flex}
+aside>div{background:var(--panel);width:min(420px,100%);height:100%;overflow:auto;padding:calc(16px + env(safe-area-inset-top,0px)) 16px calc(24px + env(safe-area-inset-bottom,0px));border-inline-end:2px solid var(--pink)}
+.row{display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line);padding:8px 0}
+.row span{flex:1;min-width:0}.row button{padding:0;width:34px;height:34px;flex:none}
+input,textarea{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:9px;margin-top:8px}
+#send{display:block;margin-top:12px;background:var(--mint);border-color:var(--mint);color:#06210f}
+</style></head><body>
+<header><div class="wrap">
+<svg class="logo" viewBox="35 30 140 160" role="img" aria-label="شعار بوتيك روز" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+<g stroke="#ff2bd6">
+<path d="M100 91c-6-1-9 6-4 10 7 6 18-1 16-10-2-12-19-16-28-7-11 11-5 31 11 35 20 5 38-12 35-31"/>
+<path d="M130 88c-2-20-24-31-43-24-9 3-16 10-19 19"/>
+<path d="M68 83c-9 10-11 26-3 39 12 21 44 25 62 9 10-9 15-21 14-33"/>
+<path d="M68 83c-4-18 4-33 17-38 6 5 11 6 17 3 9-9 24-8 32 3 9 11 11 29 7 47"/>
+<path d="M65 122c-13-6-22-20-20-37 7-1 15-3 23-2M141 98c9-8 17-10 23-9 1 20-10 38-30 47"/>
+</g>
+<g stroke="#39ffb0">
+<path d="M101 143v37"/>
+<path d="M99 165c-8-17-25-21-42-17 6 17 23 24 42 17zM103 172c7-15 22-20 38-17-5 16-21 23-38 17z"/>
+</g></g></svg>
+<h1>بوتيك روز</h1>
+<p class="tag">ملابس · عطور · كريمات</p>
+<p class="where">العبيدية، غرب مسجد الرحمة</p>
+<a class="btn" href="https://wa.me/249905636558" target="_blank" rel="noopener">راسلنا على واتساب</a>
+</div></header>
+<nav><div class="wrap" id="tabs"><button id="open">السلة (<b id="count">0</b>)</button></div></nav>
+<main class="wrap">
+<input id="q" type="search" placeholder="ابحث عن منتج" aria-label="ابحث عن منتج">
+<p class="note">أضف طلبك للسلة وأرسله لنا على واتساب. التوفر والتوصيل يتم تأكيدهما معك.</p>
+<div class="grid" id="grid"></div>
+</main>
+<footer class="info wrap">
+<h2>زورونا</h2>
+<p>العبيدية، غرب مسجد الرحمة<br>إدارة: الصادق معتصم</p>
+<span class="num" id="num">0905636558</span><br>
+<button id="copy">نسخ الرقم</button>
+</footer>
+<aside id="cart" hidden><div role="dialog" aria-label="سلة الطلبات">
+<button id="close">إغلاق</button>
+<h2>سلة الطلبات</h2>
+<div id="items"></div>
+<p><strong id="total"></strong></p>
+<input id="name" placeholder="اسمك" aria-label="اسمك">
+<input id="addr" placeholder="مكان السكن" aria-label="مكان السكن">
+<textarea id="memo" rows="3" placeholder="المقاس، اللون، أو أي ملاحظة" aria-label="ملاحظات"></textarea>
+<a class="btn" id="send" target="_blank" rel="noopener">إرسال الطلب على واتساب</a>
+</div></aside>
+<script>
+// المنتجات تُقرأ من جدول Google. القائمة التالية نسخة احتياطية لو تعذر الاتصال.
+const SHEET="17Nv7JubYbgXMHZcNZm5DbbKzc-NWvYCWIE1yS19m7_U";
+const CATS={perfumes:["عطور وبخور","perfume"],makeup:["مكياج وعناية","tube"],generous:["كريمات","jar"],creams:["كريمات","jar"],accessories:["إكسسوارات","gem"],clothes:["ملابس","dress"]};
+function product(r){
+ const name=String(r.name||"").trim(),price=Number(String(r.price??"").replace(/[,\s]/g,""));
+ if(!name||!(price>0))return null;
+ const key=String(r.category||"").trim(),k=CATS[key.toLowerCase()]||[key||"أخرى","gem"];
+ const img=String(r.image||"").trim();
+ return{name,price,cat:k[0],icon:k[1],image:img.startsWith("https://")?img:""};
+}
+let PRODUCTS=[{"name": "عطر هيرش لهب الاصليه", "category": "perfumes", "price": 5000, "image": "https://i.ibb.co/8g1Y0cr9/IMG-3317.jpg"}, {"name": "طقم اكسسوارات ذهبي", "category": "accessories", "price": 1350000, "image": "https://i.ibb.co/d47Bbyjs/IMG-3316.jpg"}, {"name": "احمر شفاه", "category": "makeup", "price": 8000, "image": "https://i.ibb.co/TMYz1s0y/IMG-3315.jpg"}, {"name": "باباي مرطب جسم", "category": "makeup", "price": 15000, "image": "https://i.ibb.co/YFyb4RVT/IMG-3314.jpg"}, {"name": "عطر كوين", "category": "perfumes", "price": 65000, "image": "https://i.ibb.co/gFScrJjG/IMG-3313.png"}, {"name": "دلكة سودانية", "category": "makeup", "price": 30000, "image": "https://i.ibb.co/kbS3KBp/IMG-3318.jpg"}, {"name": "صندلية العنود", "category": "perfumes", "price": 45000, "image": "https://i.ibb.co/1Yn86Sdn/IMG-3324.jpg"}, {"name": "كلنا عرب", "category": "generous", "price": 90000, "image": "https://i.ibb.co/67hgjBQX/IMG-3325.jpg"}, {"name": "مجموعة سيرم", "category": "makeup", "price": 60000, "image": "https://i.ibb.co/mFJ08Yb3/IMG-3326.jpg"}, {"name": "كريم دوڤ", "category": "makeup", "price": 15000, "image": "https://i.ibb.co/xtzNTDrX/IMG-3328.jpg"}, {"name": "كريم سيراڤي", "category": "makeup", "price": 20000, "image": "https://i.ibb.co/kgTZGmf5/IMG-3327.png"}, {"name": "كريم جليسوليد", "category": "makeup", "price": 12000, "image": "https://i.ibb.co/ZRN2CVQF/IMG-3329.webp"}, {"name": "حطب بخور", "category": "perfumes", "price": 20000, "image": "https://i.ibb.co/RTcb7s67/IMG-3330.jpg"}, {"name": "بخور التيمان", "category": "perfumes", "price": 18000, "image": "https://i.ibb.co/6R8XjMHJ/IMG-3331.jpg"}, {"name": "حطب شاف", "category": "perfumes", "price": 15000, "image": "https://i.ibb.co/nJd4xqD/IMG-3332.jpg"}, {"name": "عطر عساف", "category": "perfumes", "price": 200000, "image": "https://i.ibb.co/PvvwD5Rp/IMG-3333.jpg"}, {"name": "كريم كوزا", "category": "generous", "price": 17000, "image": "https://i.ibb.co/MygK005w/IMG-3335.jpg"}].map(product);
+const ICONS={
+gem:"M18 12h28l12 14-26 30L6 26zM6 26h52M24 26l8 30 8-30-8-14z",
+dress:"M24 6l2 12M40 6l-2 12M26 18h12l-3 10 13 30H16l13-30z",
+abaya:"M26 8h12l8 8 10 26-8 3-5-14 5 27H16l5-27-5 14-8-3 10-26zM32 8v50",
+top:"M24 10c2 8 14 8 16 0l16 10-6 12-6-3v27H20V29l-6 3-6-12z",
+perfume:"M18 26h28a6 6 0 016 6v20a6 6 0 01-6 6H18a6 6 0 01-6-6V32a6 6 0 016-6zM26 26v-8h12v8M24 8h16v10H24zM24 42h16",
+spray:"M20 22h24v36H20zM26 22v-8h12v8M38 17h6M50 12l6-3M50 18h7M26 34h12v12H26z",
+jar:"M12 28h40v22a8 8 0 01-8 8H20a8 8 0 01-8-8zM14 16h36v12H14zM24 42h16",
+pump:"M20 28h24v30H20zM27 28v-8h10v8M32 20V8M32 8H20v6M26 40h12",
+tube:"M18 8h28l-5 40H23zM25 48h14v10H25zM28 24h8"};
+const PALETTE=["var(--pink)","var(--cyan)","var(--mint)"];
+const color=c=>PALETTE[Math.max(0,cats().indexOf(c)-1)%3];
+const cats=()=>["الكل",...new Set(PRODUCTS.map(p=>p.cat))];
+const money=n=>n.toLocaleString("en-US")+" ج.س";
+const $=id=>document.getElementById(id);
+let cart={},filter="الكل";
+try{cart=JSON.parse(localStorage.getItem("roseCart"))||{}}catch(e){}
+function el(tag,text){const e=document.createElement(tag);if(text)e.textContent=text;return e}
+function grid(){
+ $("grid").replaceChildren(...PRODUCTS.filter(p=>(filter=="الكل"||p.cat==filter)&&p.name.includes($("q").value.trim())).map(p=>{
+  const c=el("article");c.className="card";c.style.setProperty("--c",color(p.cat));
+  c.innerHTML=`<svg viewBox="0 0 64 64" aria-hidden="true"><path d="${ICONS[p.icon]||ICONS.gem}"/></svg>`;
+  if(p.image){const i=el("img");i.alt=p.name;i.loading="lazy";i.referrerPolicy="no-referrer";const icon=c.firstChild;i.onerror=()=>i.replaceWith(icon);i.src=p.image;icon.replaceWith(i)}
+  const b=el("button","أضف للسلة");b.onclick=()=>{change(p.name,1);b.textContent="تمت الإضافة ✓";setTimeout(()=>b.textContent="أضف للسلة",1200)};
+  c.append(el("h3",p.name),el("strong",money(p.price)),b);return c}));
+ if(!$("grid").children.length)$("grid").append(el("p","ما لقينا منتج بالاسم ده."));
+}
+function change(n,d){cart[n]=(cart[n]||0)+d;if(cart[n]<1)delete cart[n];draw()}
+function draw(){
+ const names=Object.keys(cart).filter(n=>PRODUCTS.some(p=>p.name==n));
+ $("count").textContent=names.reduce((s,n)=>s+cart[n],0);
+ $("items").replaceChildren(...(names.length?names.map(n=>{
+  const r=el("div");r.className="row";
+  const plus=el("button","+"),minus=el("button","−");plus.onclick=()=>change(n,1);minus.onclick=()=>change(n,-1);
+  plus.ariaLabel="زيادة "+n;minus.ariaLabel="إنقاص "+n;
+  r.append(el("span",n),minus,el("b",String(cart[n])),plus);return r}):[el("p","السلة فاضية. أضف منتجات من المتجر.")]));
+ $("total").textContent=names.length?"الإجمالي: "+money(total(names)):"";
+ $("send").hidden=!names.length;link(names);
+ try{localStorage.setItem("roseCart",JSON.stringify(cart))}catch(e){}
+}
+const total=names=>names.reduce((s,n)=>s+cart[n]*PRODUCTS.find(p=>p.name==n).price,0);
+function link(names=Object.keys(cart).filter(n=>PRODUCTS.some(p=>p.name==n))){
+ let m="السلام عليكم، عايز أطلب من بوتيك روز:\n"+names.map(n=>`- ${n} × ${cart[n]}`).join("\n")+`\nالإجمالي: ${money(total(names))}`;
+ [["name","الاسم"],["addr","السكن"],["memo","ملاحظات"]].forEach(([i,l])=>{if($(i).value.trim())m+=`\n${l}: ${$(i).value.trim()}`});
+ $("send").href="https://wa.me/249905636558?text="+encodeURIComponent(m);
+}
+function tabs(){
+ if(!cats().includes(filter))filter="الكل";
+ document.querySelectorAll("#tabs [aria-pressed]").forEach(x=>x.remove());
+ cats().forEach(c=>{const b=el("button",c);b.setAttribute("aria-pressed",c==filter);
+  b.onclick=()=>{filter=c;tabs();grid()};$("tabs").insertBefore(b,$("open"))});
+}
+function fromSheet(res){
+ if(!res||res.status=="error"||!res.table)return;
+ const heads=res.table.cols.map(c=>String(c.label).trim().toLowerCase());
+ const list=res.table.rows.map(r=>product(Object.fromEntries(heads.map((h,i)=>[h,r.c[i]?r.c[i].v:""])))).filter(Boolean);
+ if(list.length){PRODUCTS=list;tabs();grid();draw()}
+}
+function load(){
+ const t=document.createElement("script");
+ t.src=`https://docs.google.com/spreadsheets/d/${SHEET}/gviz/tq?tqx=out:json;responseHandler:fromSheet&headers=1&t=${Date.now()}`;
+ t.onload=t.onerror=()=>t.remove();document.body.append(t);
+}
+$("q").oninput=grid;
+["name","addr","memo"].forEach(i=>$(i).oninput=()=>link());
+$("open").onclick=()=>$("cart").hidden=false;
+$("close").onclick=()=>$("cart").hidden=true;
+$("cart").onclick=e=>{if(e.target==$("cart"))$("cart").hidden=true};
+document.onkeydown=e=>{if(e.key=="Escape")$("cart").hidden=true};
+$("copy").onclick=()=>{const fail=()=>getSelection().selectAllChildren($("num"));
+ try{navigator.clipboard.writeText("0905636558").then(()=>$("copy").textContent="تم النسخ ✓",fail)}catch(e){fail()}};
+tabs();grid();draw();load();
+</script>
+</body></html>
